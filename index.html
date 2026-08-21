@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shone Sonawane — Senior Software Engineer / AI Workflow Engineer</title>
+<meta name="description" content="Senior Software Engineer with 7+ years building Python backends and production LLM agentic pipelines using LangGraph, DSPy and RAG.">
+<meta property="og:title" content="Shone Sonawane — Senior Software Engineer / AI Workflow Engineer">
+<meta property="og:description" content="Python backends and production LLM agentic pipelines. LangGraph, DSPy, RAG, evaluation harnesses.">
+<meta property="og:type" content="profile">
+<meta property="og:url" content="https://sdshone.github.io">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚙️</text></svg>">
+<style>
+  :root {
+    --bg: #ffffff;
+    --surface: #f7f8fa;
+    --text: #1a1d21;
+    --muted: #5c6570;
+    --accent: #1f3864;
+    --rule: #e3e6ea;
+    --tag-bg: #eef1f6;
+    --tag-text: #33415c;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0f1218;
+      --surface: #161b23;
+      --text: #e6e9ee;
+      --muted: #9aa3ad;
+      --accent: #8ab4f8;
+      --rule: #262c36;
+      --tag-bg: #1c232e;
+      --tag-text: #b9c4d2;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 17px/1.62 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 800px; margin: 0 auto; padding: 3.5rem 1.5rem 5rem; }
+  a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 2px; }
+  a:hover { text-decoration-thickness: 2px; }
+
+  header { margin-bottom: 2.75rem; }
+  h1 {
+    font-size: clamp(2rem, 6vw, 2.7rem);
+    line-height: 1.1;
+    margin: 0 0 .4rem;
+    letter-spacing: -0.02em;
+  }
+  .role { font-size: 1.12rem; color: var(--muted); margin: 0 0 1.1rem; }
+  .meta { display: flex; flex-wrap: wrap; gap: .5rem 1.1rem; font-size: .95rem; margin-bottom: 1.5rem; }
+  .meta span { color: var(--muted); }
+
+  .actions { display: flex; flex-wrap: wrap; gap: .7rem; }
+  .btn {
+    display: inline-block;
+    padding: .55rem 1.05rem;
+    border: 1px solid var(--rule);
+    border-radius: 7px;
+    background: var(--surface);
+    color: var(--text);
+    text-decoration: none;
+    font-size: .95rem;
+    font-weight: 500;
+  }
+  .btn:hover { border-color: var(--accent); color: var(--accent); }
+  .btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+  @media (prefers-color-scheme: dark) { .btn.primary { color: #0f1218; } }
+  .btn.primary:hover { opacity: .88; color: #fff; }
+  @media (prefers-color-scheme: dark) { .btn.primary:hover { color: #0f1218; } }
+
+  section { margin-top: 2.9rem; }
+  h2 {
+    font-size: .82rem;
+    text-transform: uppercase;
+    letter-spacing: .11em;
+    color: var(--accent);
+    margin: 0 0 1.1rem;
+    padding-bottom: .45rem;
+    border-bottom: 1px solid var(--rule);
+    font-weight: 700;
+  }
+  p { margin: 0 0 1rem; }
+  .lede { font-size: 1.06rem; }
+
+  .skills { display: grid; gap: .85rem; }
+  .skillrow { display: grid; grid-template-columns: 120px 1fr; gap: .3rem 1rem; }
+  @media (max-width: 560px) { .skillrow { grid-template-columns: 1fr; } }
+  .skillrow dt { font-weight: 650; font-size: .93rem; }
+  .skillrow dd { margin: 0; }
+  .tags { display: flex; flex-wrap: wrap; gap: .38rem; }
+  .tag {
+    background: var(--tag-bg);
+    color: var(--tag-text);
+    padding: .2rem .55rem;
+    border-radius: 5px;
+    font-size: .84rem;
+    white-space: nowrap;
+  }
+
+  .job { margin-bottom: 2.1rem; }
+  .job:last-child { margin-bottom: 0; }
+  .jobhead { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: .2rem 1rem; }
+  .jobhead h3 { font-size: 1.06rem; margin: 0; font-weight: 650; }
+  .jobhead .when { color: var(--muted); font-size: .9rem; white-space: nowrap; }
+  .stack { color: var(--muted); font-size: .9rem; font-style: italic; margin: .18rem 0 .7rem; }
+  ul { margin: 0; padding-left: 1.15rem; }
+  li { margin-bottom: .5rem; }
+  li:last-child { margin-bottom: 0; }
+
+  .proj { margin-bottom: 1.6rem; }
+  .proj:last-child { margin-bottom: 0; }
+  .proj h3 { font-size: 1.04rem; margin: 0 0 .1rem; font-weight: 650; }
+  .badge {
+    font-size: .74rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: .06em;
+    color: var(--muted);
+    border: 1px solid var(--rule);
+    border-radius: 4px;
+    padding: .08rem .38rem;
+    margin-left: .5rem;
+    vertical-align: middle;
+    white-space: nowrap;
+  }
+
+  footer {
+    margin-top: 3.5rem;
+    padding-top: 1.2rem;
+    border-top: 1px solid var(--rule);
+    color: var(--muted);
+    font-size: .88rem;
+  }
+
+  @media print {
+    body { font-size: 11pt; }
+    .wrap { max-width: none; padding: 0; }
+    .actions { display: none; }
+    a { color: inherit; text-decoration: none; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <h1>Shone Sonawane</h1>
+  <p class="role">Senior Software Engineer / AI Workflow Engineer</p>
+  <div class="meta">
+    <span>Pune, India</span>
+    <a href="https://linkedin.com/in/shone-sonawane">linkedin.com/in/shone-sonawane</a>
+    <a href="https://github.com/sdshone">github.com/sdshone</a>
+    <span id="contact">email: sdshone [at] gmail [dot] com</span>
+  </div>
+  <div class="actions">
+    <a class="btn primary" href="Shone-Sonawane-Resume.pdf">Download résumé (PDF)</a>
+    <a class="btn" href="https://github.com/sdshone">GitHub</a>
+    <a class="btn" href="https://linkedin.com/in/shone-sonawane">LinkedIn</a>
+  </div>
+</header>
+
+<section>
+  <h2>Summary</h2>
+  <p class="lede">Senior Software Engineer with 7+ years building Python backends and LLM agentic pipelines using LangGraph, DSPy, and Retrieval-Augmented Generation (RAG). Now building automated entity-resolution and LLM-evaluation systems for the art market; previously shipped e-commerce, travel, and fintech backends on AWS, GCP and Heroku.</p>
+</section>
+
+<section>
+  <h2>Skills</h2>
+  <dl class="skills">
+    <div class="skillrow">
+      <dt>Languages</dt>
+      <dd><div class="tags"><span class="tag">Python</span><span class="tag">JavaScript</span><span class="tag">SQL</span></div></dd>
+    </div>
+    <div class="skillrow">
+      <dt>AI / ML</dt>
+      <dd><div class="tags"><span class="tag">LangGraph</span><span class="tag">DSPy</span><span class="tag">RAG</span><span class="tag">Qdrant</span><span class="tag">LLM-as-judge</span><span class="tag">Golden datasets</span><span class="tag">Langfuse</span><span class="tag">Prompt engineering</span><span class="tag">Gemini / Anthropic APIs</span><span class="tag">Embeddings</span><span class="tag">Vector &amp; fuzzy matching</span></div></dd>
+    </div>
+    <div class="skillrow">
+      <dt>Frameworks</dt>
+      <dd><div class="tags"><span class="tag">Django</span><span class="tag">Django REST Framework</span><span class="tag">FastAPI</span><span class="tag">Celery</span><span class="tag">Scrapy</span><span class="tag">React</span><span class="tag">Node.js (GraphQL/TypeORM)</span></div></dd>
+    </div>
+    <div class="skillrow">
+      <dt>Infra &amp; Data</dt>
+      <dd><div class="tags"><span class="tag">AWS</span><span class="tag">GCP</span><span class="tag">Heroku</span><span class="tag">Docker</span><span class="tag">PostgreSQL</span><span class="tag">MySQL</span><span class="tag">MongoDB</span><span class="tag">Redis</span><span class="tag">CI/CD (GitHub Actions, GitLab)</span></div></dd>
+    </div>
+  </dl>
+</section>
+
+<section>
+  <h2>Experience</h2>
+
+  <div class="job">
+    <div class="jobhead">
+      <h3>Overstone Art — Senior Software Engineer / AI Workflow Engineer</h3>
+      <span class="when">Dec 2024 – Present</span>
+    </div>
+    <p class="stack">Python, AWS, DSPy, LangGraph, Claude &amp; Gemini APIs, Langfuse, Docker</p>
+    <ul>
+      <li>Shipped a 9-stage LLM biography-generation pipeline for 20K+ artists — web-search grounding, entity resolution, claim decomposition and verification, guardrails and style enforcement — with Langfuse observability, deployed on AWS Batch using Fargate array jobs.</li>
+      <li>Built evaluation harnesses with versioned golden datasets, LLM-as-judge QA specs, and regression schemas; tuned pipeline quality release-over-release with DSPy prompt optimization.</li>
+      <li>Built an 8-stage auction-data pipeline (scrape, normalise, review, post-sale) processing ~10k records per day across Christie's, Sotheby's, Phillips and Bonhams, with MongoDB and MySQL stores and automated data-quality checks on a schedule with alerting.</li>
+      <li>Hardened scraping infrastructure with proxy rotation, dynamic proxy fetching, and a centralised request handler with per-source rate limiting; set up the repository's CI pipeline, enabling same-day data refreshes.</li>
+      <li>Delivered full-stack platform features (React, Node.js GraphQL/TypeORM): art newsfeed with admin editing flows, and an asset-location-tracking service with paginated location history and bulk updates.</li>
+      <li>Extended the pipeline to a new asset class (watches) with its own schema and normaliser, and ran the evaluation that selected the structured-extraction framework for LLM-based parsing.</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <div class="jobhead">
+      <h3>Journee — Senior Software Engineer</h3>
+      <span class="when">Apr 2022 – Dec 2024</span>
+    </div>
+    <p class="stack">Python (Django), PostgreSQL, Stripe, Heroku — travel-matchmaking platform</p>
+    <ul>
+      <li>Built self-service trip management (flight changes, accommodation upgrades, traveler additions, trip extensions), lifting conversion by 25% and reducing support load.</li>
+      <li>Shipped app-wide multi-currency checkout with Stripe plus localization across US, UK and Canada markets.</li>
+      <li>Implemented passwordless authentication (magic links) and authorization serving 50K+ users.</li>
+      <li>Improved accommodation ranking via web scraping and ETL, and added bulk trip bookings to speed up operations.</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <div class="jobhead">
+      <h3>AdNabu — Senior Software Engineer</h3>
+      <span class="when">Nov 2020 – Apr 2022</span>
+    </div>
+    <p class="stack">Python (Django), PostgreSQL, Redis, Celery — Shopify to Google Merchant Center sync for 100+ merchants, 1M+ products</p>
+    <ul>
+      <li>Cut database and task-queue load 30% by profiling GCP Query Insights and optimizing Django ORM queries.</li>
+      <li>Migrated OAuth and Payment APIs from Python 2 to 3 with zero end-user impact.</li>
+      <li>Shipped customer-requested features (Judge.me product-review integration, Metafields) and migrated the remarketing app from Jinja to React with Shopify Polaris for a responsive UI.</li>
+      <li>Mentored new hires on iterative development, testing, and delivery; led incident triage with root-cause analyses.</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <div class="jobhead">
+      <h3>Advarisk — Software Engineer</h3>
+      <span class="when">Mar 2020 – Nov 2020</span>
+    </div>
+    <p class="stack">Python (Django), PostgreSQL, AWS S3, RabbitMQ — financial risk reports</p>
+    <ul>
+      <li>Built async multi-source financial report generation (NSE/BSE, shareholding, CIBIL) with Pandas and RabbitMQ, syncing outputs to S3 and enabling faster underwriting decisions for lenders.</li>
+      <li>Led the Django REST Framework API project with Swagger documentation and API usage tracking, contributing a fix upstream to <a href="https://github.com/lingster/drf-api-tracking/pull/32">drf-api-tracking</a>; wrote Scrapy and BeautifulSoup scrapers for public-domain data.</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <div class="jobhead">
+      <h3>Keywordio — Software Engineer</h3>
+      <span class="when">Dec 2018 – Dec 2019</span>
+    </div>
+    <p class="stack">Python (Django), MySQL, GCP, Jinja, JavaScript — keyword-based ads generator</p>
+    <ul>
+      <li>Automated bulk Google Ads creation (Google Ads API, pandas); built an ad-preview and keyword-suggestion tool.</li>
+      <li>Wrote e-commerce web scrapers (BeautifulSoup/Scrapy) and mentored new joiners in a small, fast-moving team.</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <h2>Personal Projects</h2>
+
+  <div class="proj">
+    <h3>Life OS</h3>
+    <p class="stack">Python, Telegram, Raspberry Pi, DeepSeek / Gemini / Ollama</p>
+    <p>A self-hosted agentic assistant running unattended on a Raspberry Pi since August 2026. A multi-provider model router with fallback chains handles routing and provider failures. The interesting part is reliability: LLM tool calls can report success while writing nothing, so the system uses deterministic guardrails — a sanctioned script for every write, and reconciliation jobs that check the gateway log against the data — rather than trusting the model's own account of what it did. Cron scheduling, health telemetry, a status dashboard, and hourly offsite backup round it out.</p>
+  </div>
+
+  <div class="proj">
+    <h3>Trademark Monitor <span class="badge">In progress</span></h3>
+    <p class="stack">FastAPI, Scrapy + Selenium, Celery/Redis, PostgreSQL, React + TypeScript, Docker Compose</p>
+    <p>A trademark-watch platform for Indian IP filings. An adaptive incremental crawl queue handles OTP and CAPTCHA session flows through Selenium; Celery Beat workers run spiders as isolated subprocesses so a crashing crawl can't take the worker with it. Tracks status changes, fires deadline alerts, supports multi-tenant organisations, and tests parsers against captured HTML fixtures rather than live pages.</p>
+  </div>
+</section>
+
+<section>
+  <h2>Open Source</h2>
+  <ul>
+    <li><strong>Sentry</strong> — fixed a Slack-integration bug where message tags were dropped on issue assignment. <a href="https://github.com/getsentry/sentry/pull/40587">PR #40587</a></li>
+    <li><strong>drf-api-tracking</strong> — fixed user resolution to use Django's <code>get_username()</code> rather than the <code>username</code> attribute directly. <a href="https://github.com/lingster/drf-api-tracking/pull/32">PR #32</a></li>
+  </ul>
+</section>
+
+<section>
+  <h2>Education</h2>
+  <div class="jobhead">
+    <h3>B.E., Computer Engineering — Maharashtra Institute of Technology, Pune</h3>
+    <span class="when">2014 – 2018</span>
+  </div>
+  <p class="stack">First class with distinction</p>
+</section>
+
+<footer>
+  <p>Built as a static page, hosted on GitHub Pages. <a href="Shone-Sonawane-Resume.pdf">Résumé PDF</a>.</p>
+</footer>
+
+</div>
+
+<script>
+  // Assemble the mailto at runtime so the address isn't sitting in the HTML for scrapers.
+  (function () {
+    var el = document.getElementById('contact');
+    if (!el) return;
+    var user = ['sd', 'shone'].join('');
+    var host = ['gmail', 'com'].join('.');
+    var addr = user + String.fromCharCode(64) + host;
+    var a = document.createElement('a');
+    a.href = 'mailto:' + addr;
+    a.textContent = addr;
+    el.textContent = '';
+    el.appendChild(a);
+  })();
+</script>
+</body>
+</html>
