@@ -1,6 +1,6 @@
 # sdshone.github.io
 
-Personal site — served at <https://sdshone.github.io>.
+Personal site — served at <https://cv.shonesonawane.in> (custom domain via the `CNAME` file; sdshone.github.io redirects there).
 
 Static single page, no build step and no dependencies. `index.html` contains the
 markup, styles and one small script; `Shone-Sonawane-Resume.pdf` is the downloadable
