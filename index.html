@@ -155,12 +155,10 @@
   <p class="role">Senior Software Engineer / AI Workflow Engineer</p>
   <div class="meta">
     <span>Pune, India</span>
-    <a href="https://linkedin.com/in/shone-sonawane">linkedin.com/in/shone-sonawane</a>
-    <a href="https://github.com/sdshone">github.com/sdshone</a>
-    <span id="contact">email: sdshone [at] gmail [dot] com</span>
   </div>
   <div class="actions">
     <a class="btn primary" href="Shone-Sonawane-Resume.pdf">Download résumé (PDF)</a>
+    <a class="btn" id="email-btn" href="#">Email</a>
     <a class="btn" href="https://github.com/sdshone">GitHub</a>
     <a class="btn" href="https://linkedin.com/in/shone-sonawane">LinkedIn</a>
   </div>
@@ -307,16 +305,11 @@
 <script>
   // Assemble the mailto at runtime so the address isn't sitting in the HTML for scrapers.
   (function () {
-    var el = document.getElementById('contact');
-    if (!el) return;
+    var btn = document.getElementById('email-btn');
+    if (!btn) return;
     var user = ['sd', 'shone'].join('');
     var host = ['gmail', 'com'].join('.');
-    var addr = user + String.fromCharCode(64) + host;
-    var a = document.createElement('a');
-    a.href = 'mailto:' + addr;
-    a.textContent = addr;
-    el.textContent = '';
-    el.appendChild(a);
+    btn.href = 'mailto:' + user + String.fromCharCode(64) + host;
   })();
 </script>
 </body>
